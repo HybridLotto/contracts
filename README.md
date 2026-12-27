@@ -9,6 +9,12 @@ Source code of the smart contracts behind [Hybrid Lotto](https://hybridlotto.win
 - Three winners are drawn. The prize pool is split **65% / 25% / 10%**. The split is written into the round when it is created and cannot change for that round.
 - Prizes are paid in USDC (native USDC on Polygon). A winner can also claim a prize directly from the round contract after a set delay. A cancelled round lets every buyer with a wallet take a refund on their own.
 
+## What it is not
+
+- Not a deposit or investment platform: there is no account to top up, no balance and nothing to withdraw. A ticket is for one round; a prize in USDC goes straight to the winner's own wallet.
+- We never ask for a fee, a tax or any other payment to release a prize, and never for a recovery phrase or a private key.
+- A ticket is a game of chance, not an investment: it brings no interest or income.
+
 ## Contracts
 
 | File | What it is |
@@ -78,6 +84,8 @@ Found a vulnerability? See [SECURITY.md](SECURITY.md).
 
 - Website: <https://hybridlotto.win>
 - How to verify us: <https://hybridlotto.win/trust>
+- Questions and answers: <https://hybridlotto.win/faq>
+- The factory on Polygonscan (name tag "Hybrid Lotto: Factory"): <https://polygonscan.com/address/0x20D2c608abb9256344F6E0Fd5ed7e1fF634f3AB4>
 - Telegram bot: [@HybridLotteryBot](https://t.me/HybridLotteryBot)
 - Telegram channel: [@HybridLotto](https://t.me/HybridLotto)
 - Support: support@hybridlotto.win
