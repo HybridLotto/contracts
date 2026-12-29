@@ -88,6 +88,7 @@ Found a vulnerability? See [SECURITY.md](SECURITY.md).
 - The factory on Polygonscan (name tag "Hybrid Lotto: Factory"): <https://polygonscan.com/address/0x20D2c608abb9256344F6E0Fd5ed7e1fF634f3AB4>
 - Telegram bot: [@HybridLotteryBot](https://t.me/HybridLotteryBot)
 - Telegram channel: [@HybridLotto](https://t.me/HybridLotto)
+- X (Twitter): [@HybridLotto](https://x.com/HybridLotto)
 - Support: support@hybridlotto.win
 
 18+. A lottery is a game of chance. Online lotteries are restricted or prohibited in some countries — play only where it is legal for you.
